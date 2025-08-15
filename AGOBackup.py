@@ -16,7 +16,8 @@ import keyring
 
 # --- ArcGIS Online Connection ---
 # Enter your portal URL, username, and password.
-# For better security, use keyring
+# For better security, use keyring as opposed to hardcoding credentials
+# I chose keyring as it is standard in an ArcGIS Pro conda environment
 # See: https://developers.arcgis.com/python/guide/working-with-different-authentication-schemes/
 PORTAL_URL = "https://www.arcgis.com"
 USERNAME = ""
@@ -213,4 +214,5 @@ def main():
             logger.error("Log file path not found, cannot send email.")
 
 if __name__ == "__main__":
+
     main()
